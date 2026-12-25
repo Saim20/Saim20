@@ -1,6 +1,6 @@
 ### Hey, I'm Saim 👋
 
-I keep forgetting what things I've built, so I'm leaving a cheat sheet here before the list grows again.
+I keep forgetting what things I've built, so I'm leaving an artifact here before the list grows again.
 
 ```sh
 $ whoami
